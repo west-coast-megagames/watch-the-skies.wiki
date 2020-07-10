@@ -1,0 +1,16 @@
+Welcome to the **Project Nexus** watch-the-skies prototype wiki!
+
+## Project Nexus Prototype Roadmap
+***
+* v0.0.0 - _Server Infrastructure_ [10/1/2019]
+* v0.1.0 - _Ops Module | Interceptions Tab_ [11/7/2019]
+* v0.1.1 - _Governance Module | Budget Tab_ [12/31/2019]
+* v0.1.2 - _Multi-Team Integration_ [01/15/2020]
+* v0.1.3 - _**Sci Module**_ [Current Development]
+* v0.1.4 - Gov Module | Infrastructure / Base systems
+* v0.1.5 - Alien App / News App
+* v0.1.6 - Diplomatic Module
+* v0.1.7 - UN Module
+* v0.1.8 - Espionage System/Tab
+* v0.1.9 - Ops Module | Global Ops Tab & Nuclear Tabs
+* v0.2.0 - Functional Prototype | Refinement & Testing
