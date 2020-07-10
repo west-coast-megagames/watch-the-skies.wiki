@@ -43,4 +43,6 @@ const AircraftSchema = new Schema({
 ```
 </details>
 
+## Properties
+
 ## Functions
