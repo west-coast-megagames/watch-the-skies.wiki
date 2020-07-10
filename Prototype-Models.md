@@ -17,7 +17,7 @@ These objects are owned by the specific game, and store information about that g
 ## Game Data
 * Log
     * Game Log, used to track game interactions and capture information about them and their in-game and IRL timestamps.
-* Team
+* [Team](https://github.com/west-coast-megagames/watch-the-skies/wiki/%5BModel%5D-Team)
     * A unique set of players, and their game data.
 * Accounts
 
