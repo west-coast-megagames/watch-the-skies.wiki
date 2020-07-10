@@ -1,4 +1,9 @@
-# Project Nexus WTS Prototype Routes
+# WTS Prototype HTTP Routes
+These routes can be accessed from the base hosting URL of the server to provide JSON data back to the client. Each route has a series of sub-routes for more specific functions. There are currently 3 kinds of routes
+1. Game Routes - These routes trigger specific game functions/processes
+2. API Routes - These routes provide basic GET/POST/PUT/DEL routes to the database for a model
+3. Custom Routes - These routes were built for a specific use-case
+***
 * `/` - Home Routes 
 * `/game` - Public Game Routes
 * `/game/admin` - Private Game routes
@@ -23,3 +28,9 @@
 * `/api/logInfo` - Debug route for info logs
 * `/tableau` - Specilized API for Noah's Tableau prototype
 * `/api/control` - Game route for Controller functions **[Needs to be moved]**
+
+# WTS Prototype Websocket Routes
+The WTS Prototype currently allows for two-way web-socket connection via the JavaSript library [socket.io](https://socket.io/docs/)
+
+***
+* List coming soon
