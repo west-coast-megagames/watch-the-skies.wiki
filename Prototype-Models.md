@@ -28,7 +28,7 @@ Geographical divisions, where things happen in the game.
 ## Unit Data
 The physical units in the game, primarily by operations and governance players.
 * _Spacecraft_ [Currently implemented as a Site discriminator]
-* Aircraft
+* [Aircraft](https://github.com/west-coast-megagames/watch-the-skies/wiki/Aircraft-%5BModel%5D)
 * Military
 * Squad
 
