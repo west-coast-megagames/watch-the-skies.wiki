@@ -1,8 +1,8 @@
-The _Watch the Skies_ prototype uses a **MongoDB** as our database solution, storing our JSON data for the game in a NoSQL solution allows for data flexibility as we explore how to best digitize the game.
+The _Watch the Skies_ prototype uses a **[MongoDB](https://docs.mongodb.com/manual/introduction/)** as our database solution, storing our [JSON data](https://en.wikipedia.org/wiki/JSON) for the game in a [NoSQL](https://en.wikipedia.org/wiki/NoSQL) solution allows for data flexibility as we explore how to best digitize the game.
 
 All data models are currently in an early alpha state and will continue to be refined for consistency and useability.
 
-Each data-model is stored as a distinct collection of BSON documents in the DB, and often have discriminators of the base model for more specialized properties.
+Each data-model is defined via _[Mongoose.js](https://mongoosejs.com/)_ and then stored as a distinct collection of BSON documents in the DB, and often have [discriminators](https://mongoosejs.com/docs/discriminators.html) of the [base model](https://mongoosejs.com/docs/models.html) for more specialized properties.
 
 # Project Nexus Data Models
 These objects are owned by the Project Nexus server and store information that persists across games.
@@ -16,7 +16,9 @@ These objects are owned by the specific game, and store information about that g
 
 ## Game Data
 * Log
+    * Game Log, used to track game interactions and capture information about them and their in-game and IRL timestamps.
 * Team
+    * A unique set of players, and their game data.
 * Accounts
 
 ## Location Data
