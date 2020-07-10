@@ -7,7 +7,9 @@ Each data-model is stored as a distinct collection of BSON documents in the DB, 
 # Project Nexus Data Models
 These objects are owned by the Project Nexus server and store information that persists across games.
 * User
+    *  Users of the Project Nexus system. Individuals who are registered in the system.
 * _Achievements_ [Model Does not Exist]
+    *  Tracked progression for users across games.
 
 # WTS Prototype Data Models
 These objects are owned by the specific game, and store information about that game. They are pre-loaded from init files prior to the game date.
