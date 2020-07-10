@@ -1,5 +1,5 @@
 ## Game Role
-Aircrafts are the basic Airbased unit in _Watch the Skies_, they represent a single craft for both alien and national players capable of several mission types in the interception system of the **operations** sub-game. They are also players main tool in gaining recon and generating salvage.
+Aircraft are the basic Airbased unit in _Watch the Skies_, they represent a single craft for both alien and national players capable of several mission types in the interception system of the **operations** sub-game. They are also the primary tool for gaining recon areal information and generating salvage from shooting down opposing aircraft.
 
 ## Mongoose Model
 ```js
@@ -38,3 +38,5 @@ const AircraftSchema = new Schema({
   },
   serviceRecord: [{ type: Schema.Types.ObjectId, ref: 'Log' }]
 });```
+
+## Functions
