@@ -1,6 +1,6 @@
 Welcome to the **Project Nexus** watch-the-skies prototype wiki!
 
-## Project Nexus Prototype Roadmap
+## Project Nexus WTS Prototype Roadmap
 
 
 * v0.0.0 - _[Server Infrastructure](https://github.com/west-coast-megagames/watch-the-skies/wiki/%5Bv0.0.0%5D-Server-Infrastructure)_ [10/1/2019]
@@ -15,3 +15,12 @@ Welcome to the **Project Nexus** watch-the-skies prototype wiki!
 * v0.1.8 - Ops Module | Global Ops Tab & Nuclear Tabs
 * v0.1.9 - Sci Module | Science / Research / Salvage
 * v0.2.0 - Functional Prototype | Beta Testing and Refinement
+
+## WTS Subgames
+* Governance
+* Operations
+* Diplomatic
+* Debate
+* Scientific
+* Alien
+* Media
