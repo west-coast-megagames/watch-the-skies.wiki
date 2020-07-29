@@ -66,4 +66,4 @@ const Media = Team.discriminator("Media", new Schema({
 
 ## Properties - Base Model Properties
 
-## Functions
+## Model Methods
