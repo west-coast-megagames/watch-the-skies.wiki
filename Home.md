@@ -28,6 +28,6 @@ Welcome to the **Project Nexus** watch-the-skies prototype wiki!
 * Scientific
     * Played by _Scientists_ improving the tech-level of their team and deploying applied tech solutions to solve the world's problems through advancement.
 * Alien
-    * Played by Expedition Leads (Governance/Science), Logistics (Operations), and Envoys (Diplomatic/Deliberation) they seek to achieve their factions goal no matter the outcome for the native population...
+    * Played by _Expedition Leads_ (Governance/Science), _Logistics_ (Operations), and _Envoys_ (Diplomatic/Deliberation) they seek to achieve their factions goal no matter the outcome for the native population...
 * Media
     * Played by _Editors_ and _Corrispondents_ they seek to save the world by exposing the truth... and the truth **is** out there.
