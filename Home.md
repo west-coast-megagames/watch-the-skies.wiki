@@ -6,10 +6,10 @@ Welcome to the **Project Nexus** watch-the-skies prototype wiki!
 * v0.1.1 - _Governance Module | Budget Tab_ [12/31/2019]
 * v0.1.2 - _Multi-Team Integration_ [01/15/2020]
 * v0.1.3 - _**Basic Game-loop build**_ [Current Development]
-* v0.1.4 - Sci Module | Science / Research / Salvage
-* v0.1.5 - Gov Module | Infrastructure / Base systems
-* v0.1.6 - Diplomatic Module | Trade / Treaties
-* v0.1.7 - UN Module | Crisis / Global Events
-* v0.1.8 - Espionage System/Tab
-* v0.1.9 - Ops Module | Global Ops Tab & Nuclear Tabs
+* v0.1.4 - Gov Module | Infrastructure / Base systems
+* v0.1.5 - Diplomatic Module | Trade / Treaties
+* v0.1.6 - UN Module | Crisis / Global Events
+* v0.1.7 - Espionage System/Tab
+* v0.1.8 - Ops Module | Global Ops Tab & Nuclear Tabs
+* v0.1.9 - Sci Module | Science / Research / Salvage
 * v0.2.0 - Functional Prototype | Beta Testing and Refinement
