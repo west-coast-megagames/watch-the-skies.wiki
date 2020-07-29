@@ -1,7 +1,9 @@
 Welcome to the **Project Nexus** watch-the-skies prototype wiki!
 
 ## Project Nexus Prototype Roadmap
-* v0.0.0 - _Server Infrastructure_ [10/1/2019]
+
+
+* v0.0.0 - _[Server Infrastructure](https://github.com/west-coast-megagames/watch-the-skies/wiki/%5Bv0.0.0%5D-Server-Infrastructure)_ [10/1/2019]
 * v0.1.0 - _Ops Module | Interceptions Tab_ [11/7/2019]
 * v0.1.1 - _Governance Module | Budget Tab_ [12/31/2019]
 * v0.1.2 - _Multi-Team Integration_ [01/15/2020]
