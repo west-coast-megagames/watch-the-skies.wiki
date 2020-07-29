@@ -20,7 +20,7 @@ Welcome to the **Project Nexus** watch-the-skies prototype wiki!
 * Governance
 * Operations
 * Diplomatic
-* Debate
+* Deliberation
 * Scientific
 * Alien
 * Media
