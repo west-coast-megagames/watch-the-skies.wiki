@@ -17,6 +17,9 @@ These objects are owned by the specific game, and store information about that g
 ## Game Data
 * Log
     * Game Log, used to track game interactions and capture information about them and their in-game and IRL timestamps.
+* _Event_ [Not Implemented]
+    * An event, either system generated via player input or controller added that has geographical effects on sites and countries and consequences based on how they are handled.
+
 
 ## Team Data
 * [Team](https://github.com/west-coast-megagames/watch-the-skies/wiki/%5BModel%5D-Team)
@@ -42,7 +45,6 @@ The physical units in the game, primarily by operations and governance players.
 The agreements and concerns primarily used by the diplomatic, political and governance players
 * _Treaty_ [Not Implemented]
 * _Trade_ [Not Implemented]
-* _Crisis_ [Not Implemented]
 
 ## Scientific
 The scientific data, primarily dealt with by the scientific or governance player
