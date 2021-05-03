@@ -22,6 +22,7 @@ These objects are owned by the specific game, and store information about that g
 * [Team](https://github.com/west-coast-megagames/watch-the-skies/wiki/%5BModel%5D-Team)
     * A unique set of players, and their game data.
 * Accounts
+    * An account that tracks ownership of numerical based resources.
 * _Intel_ [Not Implemented]
 
 ## Location Data
