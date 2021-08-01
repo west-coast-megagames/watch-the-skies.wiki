@@ -4,8 +4,9 @@ Accounts hold _resource_ information for all numerically based resources in _Wat
 These are the primary player tool for dealing with transactions be it a simple purchase, activating a unit, or directly trading numerical assets to other teams as part of a **Trade** or an **Alliance**. 
 
 ## Mongoose Model - Code
-<details><summary>Expand Codeblock</summary>
+<details><summary>Expand Codeblocks</summary>
 
+### [Main Schema] AccountShema
 ```js
 const AccountSchema = new Schema({
 	model: { type: String, default: 'Account' },
@@ -40,16 +41,16 @@ const BalanceSchema = new Schema({
 ```
 </details>
 
-## Properties
-* [STRING] model: The model this object belongs to
-* [REF] team: The team that owns the Account
-* [STRING] owner: The specific owner of the account
-* [STRING] name: The accounts name
-* [STRING] code: The account unique code
-* [ARRAY - BalanceSchema] resources: The balance of all resources held by the account (BalanceSchema)
-* [ARRAY - Ref] reports: The transaction reports made by this account
-* [ARRAY - TransferSchema] schedule: Transactions scheduled by this account
-* [ARRAY - OBJECT] gameState: Previous versions of the account object
+### Properties
+* [model] «String» The model this object belongs to
+* [team] «Ref<Team>» The team that owns the Account
+* [owner] «String» The specific owner of the account
+* [name] «String» The accounts name
+* [code] «String» The account unique code
+* [resources] «Array<BalanceSchema>» The balance of all resources held by the account
+* [reports] «Array<Ref>» The transaction reports made by this account
+* [schedule] «Array<TransferSchema>» Transactions scheduled by this account
+* [gameState] «Array<Object>» Previous versions of the account object
 
 ## Methods
 ### Account.deposit()
