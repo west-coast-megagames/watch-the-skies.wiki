@@ -1,7 +1,7 @@
 ## Game Role
 Accounts hold _resource_ information for all numerically based resources in _Watch the Skies_. Each one represents the spending and trading potential for _alien_ and _national_ players and each team starts with a **Treasury** account and an account for each sub-game so they can allocate resources to specific concerns for budgeting.
 
-These are the primary player tool for dealing with transactions be it a simple purchase, activating a unit or directly trading numerical assets to other teams as part of a **Trade** or an **Alliance**. 
+These are the primary player tool for dealing with transactions be it a simple purchase, activating a unit, or directly trading numerical assets to other teams as part of a **Trade** or an **Alliance**. 
 
 ## Mongoose Model - Code
 <details><summary>Expand Codeblock</summary>
@@ -19,6 +19,25 @@ const AccountSchema = new Schema({
 	gameState: []
 });
 ```
+
+### [Sub-Schema] TransferShema
+```js
+const TransferSchema = new Schema({
+	to: { type: String },
+	from: { type: String },
+	resource: { type: String },
+	amount: { type: Number },
+	note: { type: String }
+});
+```
+
+### [Sub-Schema] BalanceSchema
+```js
+const BalanceSchema = new Schema({
+	type: { type: String },
+	balance: { type: Number, default: 0 }
+});
+```
 </details>
 
 ## Properties
@@ -33,9 +52,43 @@ const AccountSchema = new Schema({
 * [ARRAY - OBJECT] gameState: Previous versions of the account object
 
 ## Methods
-* deposit
-* Withdrawl
-* schedule
-* transfer
-* report
-* validate
+### Account.deposit()
+Deposits resources into the account via a transaction object.
+#### **Parameters**
+> [trasaction] «Object» Object that conforms to the TransferSchema
+#### **Returns**
+> [account] «Object» Modified account object
+
+### Account.withdrawl()
+Withdrawls resources from the account via a transaction object.
+#### **Parameters**
+> [trasaction] «Object» Object that conforms to the TransferSchema
+#### **Returns**
+> [account] «Object» Modified account object
+
+### Account.schedule()
+Schedules a transaction to be resolved later by adding it to the schedule array.
+#### **Parameters**
+> [trasaction] «Object» Object that conforms to the TransferSchema
+#### **Returns**
+> [message] «String» Message about the scheduled transaction
+
+### Account.transfer()
+Triggers a transfer between this account and the other account listed in the transaction.
+#### **Parameters**
+> [trasaction] «Object» Object that conforms to the TransferSchema
+#### **Returns**
+> «Void» No return
+
+### Account.report()
+Generates a transaction report based on the transaction object.
+#### **Parameters**
+> [trasaction] «Object» Object that conforms to the TransferSchema
+> [type] «String» Designates the type of report ['Deposit', 'Withdrawel'] 
+#### **Returns**
+> «Void» No return
+
+### Account.validateAccount()
+Triggers a validation of the current account object.
+#### **Returns**
+> «Void» No return
