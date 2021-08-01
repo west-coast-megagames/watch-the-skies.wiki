@@ -56,40 +56,40 @@ const BalanceSchema = new Schema({
 ### Account.deposit()
 Deposits resources into the account via a transaction object.
 #### **Parameters**
-> [trasaction] «Object» Object that conforms to the TransferSchema
+* [trasaction] «Object» Object that conforms to the TransferSchema
 #### **Returns**
-> [account] «Object» Modified account object
+* [account] «Object» Modified account object
 
 ### Account.withdrawl()
 Withdrawls resources from the account via a transaction object.
 #### **Parameters**
-> [trasaction] «Object» Object that conforms to the TransferSchema
+* [trasaction] «Object» Object that conforms to the TransferSchema
 #### **Returns**
-> [account] «Object» Modified account object
+* [account] «Object» Modified account object
 
 ### Account.schedule()
 Schedules a transaction to be resolved later by adding it to the schedule array.
 #### **Parameters**
-> [trasaction] «Object» Object that conforms to the TransferSchema
+* [trasaction] «Object» Object that conforms to the TransferSchema
 #### **Returns**
-> [message] «String» Message about the scheduled transaction
+* [message] «String» Message about the scheduled transaction
 
 ### Account.transfer()
 Triggers a transfer between this account and the other account listed in the transaction.
 #### **Parameters**
-> [trasaction] «Object» Object that conforms to the TransferSchema
+* [trasaction] «Object» Object that conforms to the TransferSchema
 #### **Returns**
-> «Void» No return
+* «Void» No return
 
 ### Account.report()
 Generates a transaction report based on the transaction object.
 #### **Parameters**
-> [trasaction] «Object» Object that conforms to the TransferSchema
-> [type] «String» Designates the type of report ['Deposit', 'Withdrawel'] 
+* [trasaction] «Object» Object that conforms to the TransferSchema
+* [type] «String» Designates the type of report ['Deposit', 'Withdrawel'] 
 #### **Returns**
-> «Void» No return
+* «Void» No return
 
 ### Account.validateAccount()
 Triggers a validation of the current account object.
 #### **Returns**
-> «Void» No return
+* «Void» No return
